@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AfroConnect Growth - E-commerce Solutions for African Groceries</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-deep-teal: #006B6B;
+            --color-warm-cream: #FDF5E6;
+            --color-rich-gold: #FFC300;
+            --color-terracotta-red: #B22222;
+            --color-dark-grey: #333333;
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--color-dark-grey);
+            background-color: var(--color-warm-cream);
+        }
+        .montserrat {
+            font-family: 'Montserrat', sans-serif;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header with updated navigation -->
+    <header class="bg-white/90 sticky top-0 z-50 shadow-sm backdrop-blur-md">
+        <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-2">
+                <!-- Logo: Stylized upward graph icon with an Adinkra symbol -->
+                <svg class="h-8 w-8 text-[var(--color-rich-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                </svg>
+                <span class="montserrat text-xl font-bold text-[var(--color-deep-teal)]">AfroConnect Growth</span>
+            </a>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#services" class="text-[var(--color-deep-teal)] font-semibold hover:text-[var(--color-rich-gold)] transition-colors duration-300">
+                    E-commerce Services
+                </a>
+                <a href="#remote-teams" class="text-[var(--color-deep-teal)] font-semibold hover:text-[var(--color-rich-gold)] transition-colors duration-300">
+                    Remote Teams
+                </a>
+            </nav>
+            <a href="#contact" class="px-4 py-2 text-[var(--color-deep-teal)] font-semibold rounded-full border-2 border-[var(--color-deep-teal)] hover:bg-[var(--color-deep-teal)] hover:text-white transition-colors duration-300">
+                Contact Us
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="py-16 md:py-24">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 text-center md:text-left">
+                    <h1 class="montserrat text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight text-[var(--color-deep-teal)]">
+                        Unlock Lasting Customer Loyalty and Scale Your Team.
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-700">
+                        We help US-based African grocery businesses thrive online by turning first-time buyers into lifelong customers and providing top-tier talent.
+                    </p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 justify-center md:justify-start">
+                        <a href="#services" class="montserrat px-8 py-4 text-white font-bold rounded-xl shadow-lg transition-transform transform hover:scale-105" style="background-color: var(--color-rich-gold);">
+                            Explore Our Services
+                        </a>
+                        <a href="#remote-teams" class="montserrat px-8 py-4 text-white font-bold rounded-xl shadow-lg transition-transform transform hover:scale-105" style="background-color: var(--color-deep-teal);">
+                            Build Your Remote Team
+                        </a>
+                    </div>
+                </div>
+                <!-- Placeholder Image -->
+                <div class="relative w-full h-72 md:h-96 lg:h-[500px] rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="https://placehold.co/800x600/006B6B/FDF5E6?text=Building+Loyalty" alt="Authentic photo of an African grocery store owner" class="w-full h-full object-cover transition-transform transform hover:scale-105 duration-500">
+                </div>
+            </div>
+        </section>
+
+        <!-- ROI Calculator Section -->
+        <section id="calculator-card" class="bg-white py-12 md:py-16 rounded-3xl shadow-xl border-t-8 border-[var(--color-rich-gold)] mb-12">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-10">
+                    <h2 class="montserrat text-3xl md:text-4xl font-bold text-[var(--color-deep-teal)]">
+                        See Your Potential with Our Growth Calculator
+                    </h2>
+                    <p class="mt-2 text-lg text-gray-600">
+                        A small change in customer retention can lead to massive revenue growth.
+                    </p>
+                </div>
+                <div class="max-w-xl mx-auto bg-[var(--color-warm-cream)] p-8 rounded-2xl shadow-inner">
+                    <div class="flex flex-col space-y-6">
+                        <div>
+                            <label for="revenue" class="block text-sm font-medium text-gray-700">Current Monthly Revenue ($)</label>
+                            <input type="number" id="revenue" value="5000" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-[var(--color-deep-teal)] focus:ring-[var(--color-deep-teal)]">
+                        </div>
+                        <div>
+                            <label for="churnRate" class="block text-sm font-medium text-gray-700">Current Monthly Churn Rate (%)</label>
+                            <input type="number" id="churnRate" value="10" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-[var(--color-deep-teal)] focus:ring-[var(--color-deep-teal)]">
+                        </div>
+                        <div>
+                            <label for="targetChurn" class="block text-sm font-medium text-gray-700">Target Monthly Churn Rate (%)</label>
+                            <input type="number" id="targetChurn" value="5" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-[var(--color-deep-teal)] focus:ring-[var(--color-deep-teal)]">
+                        </div>
+                        <div class="text-center">
+                            <button id="calculateBtn" class="montserrat w-full px-6 py-3 font-bold text-white rounded-lg shadow-md transition-colors duration-300 hover:bg-opacity-90" style="background-color: var(--color-deep-teal);">
+                                Calculate Potential Savings
+                            </button>
+                        </div>
+                        <div id="result" class="mt-4 text-center text-xl font-bold text-[var(--color-deep-teal)] hidden">
+                            <span class="text-gray-500">Your potential annual growth:</span> <span id="growthAmount" class="montserrat text-3xl text-[var(--color-rich-gold)]">$0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="montserrat text-3xl md:text-4xl font-bold text-[var(--color-deep-teal)]">
+                        Our Proven E-commerce Solutions
+                    </h2>
+                    <p class="mt-4 text-lg text-gray-600">
+                        From building your foundation to retaining your customers, we handle it all with a strategic approach.
+                    </p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Pillar 1: Strategic Foundation -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-[var(--color-rich-gold)] text-center transition-transform transform hover:scale-105 duration-300">
+                        <svg class="h-16 w-16 mx-auto text-[var(--color-rich-gold)] mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 8h6m-6 4h6m-6 4h6m-6-16v16M5 19v2" />
+                        </svg>
+                        <h3 class="montserrat text-2xl font-bold text-[var(--color-deep-teal)] mb-2">Strategic Foundation</h3>
+                        <ul class="text-gray-700 list-disc list-inside space-y-2 text-left">
+                            <li>Storefront & E-commerce Platform Setup</li>
+                            <li>Google & Meta Business Profile Optimization</li>
+                        </ul>
+                    </div>
+                    <!-- Pillar 2: Retention & Growth -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-[var(--color-rich-gold)] text-center transition-transform transform hover:scale-105 duration-300">
+                        <svg class="h-16 w-16 mx-auto text-[var(--color-rich-gold)] mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                        </svg>
+                        <h3 class="montserrat text-2xl font-bold text-[var(--color-deep-teal)] mb-2">Retention & Growth</h3>
+                        <ul class="text-gray-700 list-disc list-inside space-y-2 text-left">
+                            <li>Customer Loyalty Programs</li>
+                            <li>Automated Email & SMS Marketing</li>
+                            <li>Subscription & Bundling Models</li>
+                        </ul>
+                    </div>
+                    <!-- Pillar 3: Operational Excellence -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-[var(--color-rich-gold)] text-center transition-transform transform hover:scale-105 duration-300">
+                        <svg class="h-16 w-16 mx-auto text-[var(--color-rich-gold)] mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h1m4 0h1M7 4h16a2 2 0 012 2v10a2 2 0 01-2 2H3a2 2 0 01-2-2V6a2 2 0 012-2zm2 10V6a2 2 0 01-2-2H3a2 2 0 01-2-2v12a2 2 0 012 2h18a2 2 0 012-2v-2" />
+                        </svg>
+                        <h3 class="montserrat text-2xl font-bold text-[var(--color-deep-teal)] mb-2">Operational Excellence</h3>
+                        <ul class="text-gray-700 list-disc list-inside space-y-2 text-left">
+                            <li>Point of Sale (POS) Integration</li>
+                            <li>Inventory Management Systems</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New: Remote Teams Section -->
+        <section id="remote-teams" class="py-16 md:py-24 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="montserrat text-3xl md:text-4xl font-bold text-[var(--color-deep-teal)]">
+                        Scale Your Business with Expert Remote Teams from Nigeria
+                    </h2>
+                    <p class="mt-4 text-lg text-gray-600">
+                        Access top talent to manage your ads, social media, and customer service—all while saving on overhead.
+                    </p>
+                </div>
+                <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 text-center">
+                    <!-- Ad Managers -->
+                    <div class="bg-white p-6 rounded-2xl shadow-lg border-b-4 border-[var(--color-rich-gold)] transition-transform transform hover:scale-105 duration-300">
+                        <svg class="h-12 w-12 mx-auto text-[var(--color-rich-gold)] mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M4 7l2 1M4 7l2-1M4 7v2.5M12 21.5V20m0-2.5V17m0 2.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+                        </svg>
+                        <h3 class="montserrat text-xl font-bold text-[var(--color-deep-teal)]">Ad Managers</h3>
+                    </div>
+                    <!-- Social Media Managers -->
+                    <div class="bg-white p-6 rounded-2xl shadow-lg border-b-4 border-[var(--color-rich-gold)] transition-transform transform hover:scale-105 duration-300">
+                        <svg class="h-12 w-12 mx-auto text-[var(--color-rich-gold)] mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <h3 class="montserrat text-xl font-bold text-[var(--color-deep-teal)]">Social Media Managers</h3>
+                    </div>
+                    <!-- Graphic Designers -->
+                    <div class="bg-white p-6 rounded-2xl shadow-lg border-b-4 border-[var(--color-rich-gold)] transition-transform transform hover:scale-105 duration-300">
+                        <svg class="h-12 w-12 mx-auto text-[var(--color-rich-gold)] mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-4m-4-4-4 4-4-4m4 4v-4m0-4l4 4-4 4-4-4m4-4v-4" />
+                        </svg>
+                        <h3 class="montserrat text-xl font-bold text-[var(--color-deep-teal)]">Graphic Designers</h3>
+                    </div>
+                    <!-- Customer Support Specialists -->
+                    <div class="bg-white p-6 rounded-2xl shadow-lg border-b-4 border-[var(--color-rich-gold)] transition-transform transform hover:scale-105 duration-300">
+                        <svg class="h-12 w-12 mx-auto text-[var(--color-rich-gold)] mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a2 2 0 01-2-2V8a2 2 0 012-2h6a2 2 0 012 2z" />
+                        </svg>
+                        <h3 class="montserrat text-xl font-bold text-[var(--color-deep-teal)]">Customer Support</h3>
+                    </div>
+                    <!-- Content Writers -->
+                    <div class="bg-white p-6 rounded-2xl shadow-lg border-b-4 border-[var(--color-rich-gold)] transition-transform transform hover:scale-105 duration-300">
+                        <svg class="h-12 w-12 mx-auto text-[var(--color-rich-gold)] mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                        </svg>
+                        <h3 class="montserrat text-xl font-bold text-[var(--color-deep-teal)]">Content Writers</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Case Study Snippet Section -->
+        <section class="bg-white py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="relative w-full h-72 md:h-96 rounded-2xl overflow-hidden shadow-2xl">
+                        <img src="https://placehold.co/800x600/B22222/FDF5E6?text=Success+Story" alt="Client success story image" class="w-full h-full object-cover transition-transform transform hover:scale-105 duration-500">
+                    </div>
+                    <div class="space-y-6">
+                        <h2 class="montserrat text-3xl md:text-4xl font-bold text-[var(--color-deep-teal)]">
+                            From New Store to Loyal Community
+                        </h2>
+                        <blockquote class="text-xl md:text-2xl italic font-semibold text-gray-800 border-l-4 pl-4" style="border-color: var(--color-terracotta-red);">
+                            "AfroConnect Growth understood our mission from day one. They didn't just sell us a product; they built a strategy that helped us connect with our customers and grow our community. Our repeat business has doubled!"
+                        </blockquote>
+                        <p class="font-bold text-gray-900">— Mama Ngozi, Owner of Ngozi's African Market</p>
+                        <p class="text-lg text-[var(--color-deep-teal)] font-semibold">
+                            <span class="montserrat font-extrabold text-3xl text-[var(--color-rich-gold)]">105%</span> Increase in Repeat Purchase Rate.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section id="contact" class="py-16 md:py-24 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <h2 class="montserrat text-3xl md:text-4xl font-bold text-[var(--color-deep-teal)]">
+                        Ready to Grow? Let's Talk.
+                    </h2>
+                    <p class="mt-4 text-lg text-gray-600">
+                        Fill out the form below to schedule your free consultation and discover your store's growth potential.
+                    </p>
+                </div>
+                <div class="max-w-2xl mx-auto bg-white p-8 md:p-12 rounded-2xl shadow-xl">
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                            <input type="text" id="name" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-[var(--color-deep-teal)] focus:ring-[var(--color-deep-teal)]">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                            <input type="email" id="email" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-[var(--color-deep-teal)] focus:ring-[var(--color-deep-teal)]">
+                        </div>
+                        <div>
+                            <label for="storeName" class="block text-sm font-medium text-gray-700">Store Name</label>
+                            <input type="text" id="storeName" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-[var(--color-deep-teal)] focus:ring-[var(--color-deep-teal)]">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">How can we help you?</label>
+                            <textarea id="message" rows="4" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-[var(--color-deep-teal)] focus:ring-[var(--color-deep-teal)]"></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="montserrat w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-bold text-white transition-colors duration-300" style="background-color: var(--color-deep-teal);">
+                                Submit
+                            </button>
+                        </div>
+                    </form>
+                    <div id="successMessage" class="mt-6 p-4 rounded-md text-center hidden" style="background-color: var(--color-rich-gold); color: white;">
+                        Thank you for your message! We'll be in touch soon.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-gray-200 py-8">
+        <div class="container mx-auto px-6 text-center text-gray-500">
+            <p>&copy; 2025 AfroConnect Growth. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const contactForm = document.getElementById('contactForm');
+            const successMessage = document.getElementById('successMessage');
+
+            contactForm.addEventListener('submit', function(event) {
+                event.preventDefault();
+                contactForm.reset();
+                successMessage.classList.remove('hidden');
+                setTimeout(() => {
+                    successMessage.classList.add('hidden');
+                }, 5000);
+            });
+
+            const revenueInput = document.getElementById('revenue');
+            const churnRateInput = document.getElementById('churnRate');
+            const targetChurnInput = document.getElementById('targetChurn');
+            const calculateBtn = document.getElementById('calculateBtn');
+            const resultDiv = document.getElementById('result');
+            const growthAmountSpan = document.getElementById('growthAmount');
+
+            function calculateGrowth() {
+                const revenue = parseFloat(revenueInput.value);
+                const churnRate = parseFloat(churnRateInput.value) / 100;
+                const targetChurn = parseFloat(targetChurnInput.value) / 100;
+
+                if (isNaN(revenue) || isNaN(churnRate) || isNaN(targetChurn) || revenue <= 0 || churnRate < targetChurn) {
+                    growthAmountSpan.textContent = "$0";
+                    resultDiv.classList.remove('flex');
+                    resultDiv.classList.add('hidden');
+                    return;
+                }
+
+                // Simple calculation of retained revenue
+                const initialRetained = revenue * (1 - churnRate);
+                const targetRetained = revenue * (1 - targetChurn);
+                const monthlyGrowth = targetRetained - initialRetained;
+                const annualGrowth = monthlyGrowth * 12;
+
+                growthAmountSpan.textContent = `$${annualGrowth.toLocaleString('en-US', { maximumFractionDigits: 0 })}`;
+                resultDiv.classList.remove('hidden');
+                resultDiv.classList.add('flex', 'flex-col', 'items-center');
+            }
+
+            calculateBtn.addEventListener('click', calculateGrowth);
+
+            // Optional: Recalculate on input change
+            [revenueInput, churnRateInput, targetChurnInput].forEach(input => {
+                input.addEventListener('input', calculateGrowth);
+            });
+            calculateGrowth(); // Initial calculation on page load
+        });
+    </script>
+</body>
+</html>
